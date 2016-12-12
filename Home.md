@@ -1,0 +1,17 @@
+Welcome to the nebackup wiki!
+
+Requirements:
+* GLPI of course.
+* A TFTP server (Make sure the service is started).
+* If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
+
+Steps to install:
+1. Download [Last Release](/jsamaniegog/nebackup/releases/latest).
+2. Uncompress folder and upload to GLPI server in the folder glpi/plugins/.
+3. Go to plugins setup and press install and enable.
+4. Click on the name of the plugin or in menu Setup > NEBackup (second option not works with GLPI version 0.90), and configure NEBackup with your preferences.
+5. Go to entities page, select your entity and click on NEBackup tab, then type the name of your TFTP server, the community of your switches (usually: public) and if it's recursive or not. Click add button to save.
+6. Go to Automatic Actions and select nebackup task. Run it and check if the files are generated on the server.
+7. Search a switch into GLPI that has copy, you will see at the bottom the link for download the file.
+
+
