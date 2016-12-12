@@ -1,0 +1,21 @@
+# ¡Bienvenido al wiki de NEBackup!
+
+## Requisitos:
+* GLPI, por supuesto.
+* Un servidor TFTP (Asegúrese de que el servicio está iniciado).
+* Si desea descargar los archivos desde la página de "Dispositivos de red", debe instalar el cliente tftp en el servidor GLPI. (En CentOS: **yum install tftp**)
+
+## Pasos para instalar:
+
+1. Descargue [Última versión] (/jsamaniegog/nebackup/releases/latest).
+2. Descomprima la carpeta y súbala al servidor GLPI en la carpeta glpi/plugins/.
+3. Vaya a la configuración de complementos(plugins) y presione **Instalar y Activar**.
+4. Haga clic en el nombre del complemento o en el menú **Configuración > NEBackup** (la segunda opción no funciona con la versión 0.90 de GLPI) y configure NEBackup con sus preferencias.
+5. Vaya a la página de entidades, seleccione su entidad y haga clic en la pestaña NEBackup, luego escriba el nombre de su servidor TFTP, la comunidad de sus switches (normalmente: public) y si se aplica a entidades hijas o no. Haga clic en el botón Añadir para guardar.
+6. Vaya a Tareas automáticas y seleccione la tarea nebackup. Ejecútelo y compruebe si los archivos se generan en el servidor.
+7. Busque un switch en GLPI del que tenga copia, verá en la parte inferior el enlace para descargar el archivo.
+
+
+NOTAS
+
+NEBackup sólo guarda una copia de la configuración del switch en un servidor TFTP, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
