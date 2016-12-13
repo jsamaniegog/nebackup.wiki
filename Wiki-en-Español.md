@@ -7,7 +7,7 @@
 
 ## Advertencias:
 * Este plugin solo ha sido probado en un servidor GLPI con linux (concretamente con CentOS 7).
-* If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load.
+* Si instalas el cliente tftp y el servicio tftp está caido obtendrás un tiempo de espera agotado, y la página de equipamiento de red tardará más tiempo en cargar. Si tú servidor no está activo lo mejor es que elimines la configuración de la entidad correspondiente.
 
 ## Pasos para instalar:
 
