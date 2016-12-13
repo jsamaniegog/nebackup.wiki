@@ -7,7 +7,7 @@
 
 ## Warnings:
 * This plugin has only been tested on GLPI server with linux (specifically with CentOS 7).
-* If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load.
+* If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load. If your server is not active it is best to delete the configuration of the corresponding entity.
 
 ## Steps to install:
 
