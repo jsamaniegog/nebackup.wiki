@@ -5,6 +5,10 @@
 * A TFTP server (Make sure the service is started).
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 
+## Warnings:
+* This plugin has only been tested on GLPI server with linux (specifically with CentOS 7).
+* If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load.
+
 ## Steps to install:
 
 1. Download [Last Release](/jsamaniegog/nebackup/releases/latest).
