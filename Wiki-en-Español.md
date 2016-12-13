@@ -5,6 +5,10 @@
 * Un servidor TFTP (Asegúrese de que el servicio está iniciado).
 * Si desea descargar los archivos desde la página de "Dispositivos de red", debe instalar el cliente tftp en el servidor GLPI. (En CentOS: **yum install tftp**)
 
+## Advertencias:
+* Este plugin solo ha sido probado en un servidor GLPI con linux (concretamente con CentOS 7).
+* If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load.
+
 ## Pasos para instalar:
 
 1. Descargue [Última versión] (/jsamaniegog/nebackup/releases/latest).
