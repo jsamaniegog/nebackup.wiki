@@ -15,7 +15,7 @@
 2. Descomprima la carpeta y súbala al servidor GLPI en la carpeta glpi/plugins/.
 3. Vaya a la configuración de complementos(plugins) y presione **Instalar y Activar**.
 4. Haga clic en el nombre del complemento o en el menú **Configuración > NEBackup** (la segunda opción no funciona con la versión 0.90 de GLPI) y configure NEBackup con sus preferencias.
-5. Vaya a la página de entidades, seleccione su entidad y haga clic en la pestaña NEBackup, luego escriba el nombre de su servidor TFTP, la comunidad de sus switches (normalmente: public) y si se aplica a entidades hijas o no. Haga clic en el botón Añadir para guardar.
+5. Vaya a la página de entidades, seleccione su entidad y haga clic en la pestaña NEBackup, luego escriba el nombre de su servidor TFTP, la comunidad de sus switches (Comunidad de Lectura/Escritura SNMP, ejemplo: private) y si se aplica a entidades hijas o no. Haga clic en el botón Añadir para guardar.
 6. Vaya a Tareas automáticas y seleccione la tarea nebackup. Ejecútelo y compruebe si los archivos se generan en el servidor.
 7. Busque un switch en GLPI del que tenga copia, verá en la parte inferior el enlace para descargar el archivo.
 
