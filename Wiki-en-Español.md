@@ -20,6 +20,6 @@
 7. Busque un switch en GLPI del que tenga copia, verá en la parte inferior el enlace para descargar el archivo.
 
 
-NOTAS
+# NOTAS
 
 NEBackup sólo guarda una copia de la configuración del switch en un servidor TFTP, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
