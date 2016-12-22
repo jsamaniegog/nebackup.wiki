@@ -3,7 +3,7 @@
 ## Requisitos:
 * GLPI, por supuesto.
 * Un servidor TFTP (Asegúrese de que el servicio está iniciado).
-* Comandos Net-SNMP: snmpset y snmpwalk. (Instalar en CentOS: **yum install net-snmp***)
+* Comandos Net-SNMP. (Instalar en CentOS: **yum install net-snmp***)
 * Si desea descargar los archivos desde la página de "Dispositivos de red", debe instalar el cliente tftp en el servidor GLPI. (En CentOS: **yum install tftp**)
 
 ## Advertencias:
