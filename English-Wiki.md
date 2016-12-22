@@ -3,6 +3,7 @@
 ## Requirements:
 * GLPI of course.
 * A TFTP server (Make sure the service is started).
+* Net-SNMP commands. (Installation on CentOS: **yum install net-snmp***)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 
 ## Warnings:
