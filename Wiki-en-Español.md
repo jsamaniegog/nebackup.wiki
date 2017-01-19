@@ -20,6 +20,9 @@
 6. Vaya a Tareas automáticas y seleccione la tarea nebackup. Ejecútelo y compruebe si los archivos se generan en el servidor.
 7. Busque un switch en GLPI del que tenga copia, verá en la parte inferior el enlace para descargar el archivo.
 
+## Mejoras desde la versión 2.0.0:
+* La nueva opción "Usar autentificación SNMP de FusionInventory" permite establecer la comunidad SNMP por switch en lugar de por entidad.
+* Añadido soporte para switches HP Procurve a través de telnet. Para su configuración se añade un nuevo campo en la configuración de la entidad o se usa la autentifiación SNMP de FusionInventory si tenemos activada la opción "Usar autentificación SNMP de FusionInventory". Si se escoge la segunda opción la comunidad SNMP se utilizará como contraseña telnet. El usuario utilizado en cualquier caso es admin.
 
 # NOTAS
 
