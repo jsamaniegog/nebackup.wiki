@@ -1,5 +1,8 @@
 # ¡Bienvenido al wiki de NEBackup!
 
+## Esquema:
+![Esquema](https://raw.githubusercontent.com/jsamaniegog/nebackup/master/Esquema.png)
+
 ## Requisitos:
 * GLPI, por supuesto.
 * Un servidor TFTP (Asegúrese de que el servicio está iniciado).
