@@ -5,6 +5,7 @@
 * A TFTP server (Make sure the service is started).
 * Net-SNMP commands. (Installation on CentOS: **yum install net-snmp***)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
+* Version >= 2.0.0: to make copies of HP Procurve switches you must install the telnet client on the GLPI server. (On CentOS: **yum install telnet**)
 
 ## Warnings:
 * This plugin has only been tested on GLPI server with linux (specifically with CentOS 7).
@@ -20,6 +21,9 @@
 6. Go to Automatic Actions and select nebackup task. Run it and check if the files are generated on the server.
 7. Search a switch into GLPI that has copy, you will see at the bottom the link for download the file.
 
+## Improvements since version 2.0.0:
+* The new "Use FusionInventory SNMP Authentication" option allows setting the SNMP community per switch instead of per entity.
+* Added support for HP Procurve switches via telnet. For configuration a new field has been added in the configuration of the entity or the SNMP authentication of FusionInventory is used if we have the option "Use SNMP authentication of FusionInventory" enabled. If the second option is chosen, the SNMP community will be used as the telnet password. Anyway the user used is admin.
 
 ## NOTES
 
