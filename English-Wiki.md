@@ -3,7 +3,7 @@
 ## Requirements:
 * GLPI of course.
 * A TFTP server (Make sure the service is started).
-* Net-SNMP commands. (Installation on CentOS: **yum install net-snmp***)
+* Net-SNMP commands. (Installation on CentOS: **yum install net-snmp**)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 * Version >= 2.0.0: to make copies of HP Procurve switches you must install the telnet client on the GLPI server. (On CentOS: **yum install telnet**)
 
