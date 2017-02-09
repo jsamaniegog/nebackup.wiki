@@ -28,6 +28,11 @@
 * La nueva opción "Usar autentificación SNMP de FusionInventory" permite establecer la comunidad SNMP por switch en lugar de por entidad.
 * Añadido soporte para switches HP Procurve a través de telnet. Para su configuración se añade un nuevo campo en la configuración de la entidad o se usa la autentifiación SNMP de FusionInventory si tenemos activada la opción "Usar autentificación SNMP de FusionInventory". Si se escoge la segunda opción la comunidad SNMP se utilizará como contraseña telnet. El usuario utilizado en cualquier caso es admin.
 
+## Notificaciones:
+* Ir a: Configuración > Notificaciones > Notificaciones.
+* Buscar la notificación: "NEBackup errors" y dentro de esta la pestaña "Destinatarios".
+* Buscar los destinatarios necesarios y guardar cambios.
+
 # NOTAS
 
 NEBackup sólo guarda una copia de la configuración del switch en un servidor TFTP, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
