@@ -16,7 +16,7 @@
 
 ## Pasos para instalar:
 
-1. Descargue [Última versión] (/jsamaniegog/nebackup/releases/latest).
+1. Descargue [Last Release](/jsamaniegog/nebackup/releases/latest).
 2. Descomprima la carpeta y súbala al servidor GLPI en la carpeta glpi/plugins/.
 3. Vaya a la configuración de complementos(plugins) y presione **Instalar y Activar**.
 4. Haga clic en el nombre del complemento o en el menú **Configuración > NEBackup** (la segunda opción no funciona con la versión 0.90 de GLPI) y configure NEBackup con sus preferencias.
