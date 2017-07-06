@@ -27,6 +27,7 @@
 ## Improvements since version 2.0.0:
 * The new "Use FusionInventory SNMP Authentication" option allows setting the SNMP community per switch instead of per entity.
 * Added support for HP Procurve switches via telnet. For configuration a new field has been added in the configuration of the entity or the SNMP authentication of FusionInventory is used if we have the option "Use SNMP authentication of FusionInventory" enabled. If the second option is chosen, the SNMP community will be used as the telnet password. Anyway the user used is admin.
+* [2.1.3] Added option to select the different states for which the copy is made, besides the empty state that is always made.
 
 ## Notifications:
 * Go to: Setup > Notifications > Notifications.
