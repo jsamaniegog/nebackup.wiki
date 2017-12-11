@@ -5,7 +5,7 @@
 
 ## Requirements:
 * GLPI of course.
-* A TFTP server (Make sure the service is started).
+* A TFTP server (Make sure the service is started). You must activate the options that allow you to create directories in incoming requests, otherwise you must create the routes manually. Also the option that allows to overwrite existing files, otherwise you will get an error when the file already exists.
 * Net-SNMP commands. (Installation on CentOS: **yum install net-snmp**)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 * Version >= 2.0.0: to make copies of HP Procurve switches you must install the telnet client on the GLPI server. (On CentOS: **yum install telnet**)
