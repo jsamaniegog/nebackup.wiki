@@ -9,6 +9,7 @@
 * Comandos Net-SNMP. (Instalar en CentOS: **yum install net-snmp**)
 * Si desea descargar los archivos desde la página de "Dispositivos de red", debe instalar el cliente tftp en el servidor GLPI. (En CentOS: **yum install tftp**).
 * Version >= 2.0.0: para realizar copias de los switches HP Procurve debe instalar el cliente telnet en el servidor GLPI. (En CentOS: **yum install telnet**)
+* Configuración según protocolos
 
 ## Advertencias:
 * Este plugin solo ha sido probado en un servidor GLPI con linux (concretamente con CentOS 7).
@@ -37,5 +38,5 @@
 * Buscar los destinatarios necesarios y guardar cambios.
 
 # NOTAS
-
-NEBackup sólo guarda una copia de la configuración del switch en un servidor, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
+* NEBackup sólo guarda una copia de la configuración del switch en un servidor, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
+* HP Procurve solo se soporta vía TFTP, por lo tanto si se tiene una infraestructura heterogénea con Cisco y HP es necesario utilizar un servidor TFTP ya que no se pueden configurar protocolos y servidores independientes según el fabricante.
