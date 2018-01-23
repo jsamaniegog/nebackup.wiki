@@ -29,7 +29,7 @@
 * [2.0.0] Añadido soporte para switches HP Procurve a través de telnet. Para su configuración se añade un nuevo campo en la configuración de la entidad o se usa la autentifiación SNMP de FusionInventory si tenemos activada la opción "Usar autentificación SNMP de FusionInventory". Si se escoge la segunda opción la comunidad SNMP se utilizará como contraseña telnet. El usuario utilizado en cualquier caso es admin (actualización 2.2.0 actualiza este uso).
 * [2.1.3] Añadida opción para seleccionar los diferentes estados para los que se hace la copia, además de estado vacío que se hace siempre.
 * [2.2.0] Posibilidad de seleccionar otros protocolos como: ftp, sftp, scp y rcp.
-* [2.2.0] Usuario y contraseña de Telnet para HP Procurve configurable a nivel de entidad y de equipamiento de red. Queda
+* [2.2.0] Usuario y contraseña de Telnet para HP Procurve configurable a nivel de entidad y de equipamiento de red.
 
 ## Notificaciones:
 * Ir a: Configuración > Notificaciones > Notificaciones.
