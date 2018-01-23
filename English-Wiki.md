@@ -5,7 +5,7 @@
 
 ## Requirements:
 * GLPI of course.
-* A TFTP server (Make sure the service is started). You must activate the options that allow you to create directories in incoming requests, otherwise you must create the routes manually. Also the option that allows to overwrite existing files, otherwise you will get an error when the file already exists.
+* A TFTP server (Make sure the service is started). You must activate the options that allow you to create directories in incoming requests, otherwise you must create the routes manually. Also the option that allows to overwrite existing files, otherwise you will get an error when the file already exists. From version 2.2.0 you can choose other protocols such as: FTP, SFTP, SCP or RCP.
 * Net-SNMP commands. (Installation on CentOS: **yum install net-snmp**)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 * Version >= 2.0.0: to make copies of HP Procurve switches you must install the telnet client on the GLPI server. (On CentOS: **yum install telnet**)
@@ -24,10 +24,12 @@
 6. Go to Automatic Actions and select nebackup task. Run it and check if the files are generated on the server.
 7. Search a switch into GLPI that has copy, you will see at the bottom the link for download the file.
 
-## Improvements since version 2.0.0:
-* The new "Use FusionInventory SNMP Authentication" option allows setting the SNMP community per switch instead of per entity.
-* Added support for HP Procurve switches via telnet. For configuration a new field has been added in the configuration of the entity or the SNMP authentication of FusionInventory is used if we have the option "Use SNMP authentication of FusionInventory" enabled. If the second option is chosen, the SNMP community will be used as the telnet password. Anyway the user used is admin.
+## Upgrades:
+* [2.0.0] The new "Use FusionInventory SNMP Authentication" option allows setting the SNMP community per switch instead of per entity.
+* [2.0.0] Added support for HP Procurve switches via telnet. For configuration a new field has been added in the configuration of the entity or the SNMP authentication of FusionInventory is used if we have the option "Use SNMP authentication of FusionInventory" enabled. If the second option is chosen, the SNMP community will be used as the telnet password. Anyway the user used is admin.
 * [2.1.3] Added option to select the different states for which the copy is made, besides the empty state that is always made.
+* [2.2.0] Ability to select other protocols such as: ftp, sftp, scp and rcp.
+* [2.2.0] Telnet username and password for HP Procurve configurable at entity level and network equipment level.
 
 ## Notifications:
 * Go to: Setup > Notifications > Notifications.
