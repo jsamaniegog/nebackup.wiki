@@ -58,7 +58,7 @@
   - Necesario rsh para crear directorios automáticamente.
 
 * Posibles errores vistos en «error_log»:
-  - `Permission denied, please try again. Permission denied, please try again. Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password)`: es necesario copiar id_rsa.pub 
+  - `Permission denied, please try again. Permission denied, please try again. Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password)`: es necesario copiar id_rsa.pub de GLPI al authorized_keys del servidor para descarga de archivos.
   - `Error in packet.`
 `Reason: inconsistentValue (The set value is illegal or unsupported in some way)`
 `Failed object: SNMPv2-SMI::enterprises.9.9.96.1.1.1.1.2.?`: el equipo de red no soporta el protocolo.
