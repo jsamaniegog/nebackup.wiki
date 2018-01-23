@@ -52,9 +52,10 @@
 
 * Para rcp:
   - Usuario necesaria, contraseña no necesaria.
-  - Añadir host GLPI y usuario apache a fichero .rhosts.
+  - Añadir host GLPI y usuario apache(o el que sea según tu servidor web) a fichero .rhosts.
   - [PENDIENTE DE REVISAR] Por algún motivo las pruebas realizadas dan un error cuando especificas la ruta y es necesario modificar el parámetro de configuración «Ruta raíz en el servidor» a blanco para que guarde el archivo sin directorio.
   - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
+  - Necesario rsh para crear directorios automáticamente.
 
 * Posibles errores vistos en «error_log»:
   - `Permission denied, please try again. Permission denied, please try again. Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password)`: es necesario copiar id_rsa.pub 
