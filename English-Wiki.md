@@ -15,7 +15,6 @@
 * If you install tftp client and the tftp service is down you get a timeout, and the network equipment page will take time to load. If your server is not active it is best to delete the configuration of the corresponding entity.
 
 ## Steps to install:
-
 1. Download [Last Release](/jsamaniegog/nebackup/releases/latest).
 2. Uncompress folder and upload to GLPI server in the folder glpi/plugins/. Name the folder as "nebackup".
 3. Go to plugins setup and press install and enable.
@@ -37,7 +36,24 @@
 * Find the required recipients and save changes.
 
 ## Additional configurations according to protocol:
+* For tftp:
+   - No user or password required.
+
+* For ftp:
+   - Necessary username and password.
+   - You need to create the folder structure on the server if you do not activate the option "Create directories".
+
+* For scp, sftp:
+   - Necessary username and password.
+   - Need to copy id_rsa.pub of GLPI in authorized_keys of the server to download files.
+   - You need to create the folder structure on the server if you do not activate the option "Create directories".
+
+* For rcp:
+   - Necessary user, password not necessary.
+   - Add GLPI host and apache user to .rhosts file.
+   - [PENDING TO CHECK] For some reason the tests performed give an error when you specify the route and it is necessary to modify the configuration parameter "Root path on the server" to white to save the file without directory.
+   - You need to create the folder structure on the server if you do not activate the option "Create directories".
 
 ## NOTES
-
-NEBackup only saves a copy of switch configuration on a TFTP server, this file is overwritten on each copy, if you want a incremental backup and restore versions of the file, use a backup software over this files.
+* NEBackup only saves a copy of switch configuration on a TFTP server, this file is overwritten on each copy, if you want a incremental backup and restore versions of the file, use a backup software over this files.
+* HP Procurve is only supported via TFTP, therefore if you have a heterogeneous infrastructure with Cisco and HP you need to use a TFTP server because you can not configure protocols and servers depending on the manufacturer.
