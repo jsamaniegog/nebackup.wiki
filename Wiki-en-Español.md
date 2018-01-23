@@ -47,7 +47,7 @@
 
 * Para scp, sftp:
   - Necesario usuario y contraseña.
-  - Necesario copiar id_rsa.pub en authorized_keys para descarga de archivos.
+  - Necesario copiar id_rsa.pub de GLPI en authorized_keys del servidor para descarga de archivos.
   - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
 
 * Para rcp:
