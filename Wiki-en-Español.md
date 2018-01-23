@@ -41,6 +41,10 @@
 * Para tftp:
   - No necesita de usuario ni contraseña.
 
+* Para ftp:
+  - Necesario usuario y contraseña.
+  - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
+
 * Para scp, sftp:
   - Necesario usuario y contraseña.
   - Necesario copiar id_rsa.pub en authorized_keys para descarga de archivos.
@@ -50,10 +54,6 @@
   - Usuario necesaria, contraseña no necesaria.
   - Añadir host GLPI y usuario apache a fichero .rhosts.
   - [PENDIENTE DE REVISAR] Por algún motivo las pruebas realizadas dan un error cuando especificas la ruta y es necesario modificar el parámetro de configuración «Ruta raíz en el servidor» a blanco para que guarde el archivo sin directorio.
-  - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
- 
-* Para ftp:
-  - Necesario usuario y contraseña.
   - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
 
 # NOTAS
