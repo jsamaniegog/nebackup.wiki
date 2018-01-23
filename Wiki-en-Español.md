@@ -56,6 +56,12 @@
   - [PENDIENTE DE REVISAR] Por algún motivo las pruebas realizadas dan un error cuando especificas la ruta y es necesario modificar el parámetro de configuración «Ruta raíz en el servidor» a blanco para que guarde el archivo sin directorio.
   - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
 
+* Posibles errores vistos en «error_log»:
+  - `Permission denied, please try again. Permission denied, please try again. Permission denied (publickey,gssapi-keyex,gssapi-with-mic,password)`: es necesario copiar id_rsa.pub 
+  - `Error in packet.`
+`Reason: inconsistentValue (The set value is illegal or unsupported in some way)`
+`Failed object: SNMPv2-SMI::enterprises.9.9.96.1.1.1.1.2.?`: el equipo de red no soporta el protocolo.
+
 # NOTAS
 * NEBackup sólo guarda una copia de la configuración del switch en un servidor, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
 * HP Procurve solo se soporta vía TFTP, por lo tanto si se tiene una infraestructura heterogénea con Cisco y HP es necesario utilizar un servidor TFTP ya que no se pueden configurar protocolos y servidores independientes según el fabricante.
