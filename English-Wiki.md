@@ -56,4 +56,4 @@
 
 ## NOTES
 * NEBackup only saves a copy of switch configuration on a TFTP server, this file is overwritten on each copy, if you want a incremental backup and restore versions of the file, use a backup software over this files.
-* HP Procurve is only supported via TFTP, therefore if you have a heterogeneous infrastructure with Cisco and HP you need to use a TFTP server because you can not configure protocols and servers depending on the manufacturer.
+* HP Procurve is only supported via TFTP, therefore if you have a heterogeneous infrastructure with Cisco and HP you must to use a TFTP server because you can not configure protocols and servers depending on the manufacturer.
