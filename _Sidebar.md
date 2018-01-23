@@ -1,0 +1,1 @@
+* https://github.com/jsamaniegog/nebackup/wiki/Wiki-en-Espa%C3%B1ol
