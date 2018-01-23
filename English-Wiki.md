@@ -5,7 +5,7 @@
 
 ## Requirements:
 * GLPI of course.
-* A TFTP server (Make sure the service is started). You must activate the options that allow you to create directories in incoming requests, otherwise you must create the routes manually. Also the option that allows to overwrite existing files, otherwise you will get an error when the file already exists. From version 2.2.0 you can choose other protocols such as: FTP, SFTP, SCP or RCP.
+* A TFTP server (Make sure the service is started). You must activate the options that allow you to create directories in incoming requests, otherwise you must create the routes manually. Also the option that allows to overwrite existing files, otherwise you will get an error when the file already exists. From version 2.2.0 you can choose other protocols such as: FTP, SFTP, SCP or RCP (see [Additional configurations according to protocol](https://github.com/jsamaniegog/nebackup/wiki/English-Wiki/_edit#additional-configurations-according-to-protocol)).
 * Net-SNMP commands. (Installation on CentOS: **yum install net-snmp**)
 * If you want download the files from Network Equipment page you must install tftp client on the GLPI server. (On CentOS: **yum install tftp**)
 * Version >= 2.0.0: to make copies of HP Procurve switches you must install the telnet client on the GLPI server. (On CentOS: **yum install telnet**)
@@ -35,6 +35,8 @@
 * Go to: Setup > Notifications > Notifications.
 * Look for the notification: "NEBackup errors" and within this the "Recipients" tab.
 * Find the required recipients and save changes.
+
+## Additional configurations according to protocol:
 
 ## NOTES
 
