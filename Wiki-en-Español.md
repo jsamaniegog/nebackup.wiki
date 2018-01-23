@@ -37,6 +37,25 @@
 * Buscar la notificación: "NEBackup errors" y dentro de esta la pestaña "Destinatarios".
 * Buscar los destinatarios necesarios y guardar cambios.
 
+## Configuraciones adicionales según protocolo:
+* Para tftp:
+  - No necesita de usuario ni contraseña.
+
+* Para scp, sftp:
+  - Necesario usuario y contraseña.
+  - Necesario copiar id_rsa.pub en authorized_keys para descarga de archivos.
+  - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
+
+* Para rcp:
+  - Usuario necesaria, contraseña no necesaria.
+  - Añadir host GLPI y usuario apache a fichero .rhosts.
+  - [PENDIENTE DE REVISAR] Por algún motivo las pruebas realizadas dan un error cuando especificas la ruta y es necesario modificar el parámetro de configuración «Ruta raíz en el servidor» a blanco para que guarde el archivo sin directorio.
+  - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
+ 
+* Para ftp:
+  - Necesario usuario y contraseña.
+  - Necesario crear la estructura de carpetas en el servidor si no activa la opción «Crear directorios».
+
 # NOTAS
 * NEBackup sólo guarda una copia de la configuración del switch en un servidor, este archivo se sobrescribe en cada copia, si desea una copia de seguridad incremental y las versiones de restauración del archivo, utilice un software de copia de seguridad sobre estos archivos.
 * HP Procurve solo se soporta vía TFTP, por lo tanto si se tiene una infraestructura heterogénea con Cisco y HP es necesario utilizar un servidor TFTP ya que no se pueden configurar protocolos y servidores independientes según el fabricante.
