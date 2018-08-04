@@ -16,7 +16,7 @@
 
 ## Steps to install:
 1. Download [Last Release](/jsamaniegog/nebackup/releases/latest).
-2. Uncompress folder and upload to GLPI server in the folder glpi/plugins/. Name the folder as "nebackup".
+2. Uncompress folder and upload to GLPI server in the folder glpi/plugins/. Rename the folder as "nebackup".
 3. Go to plugins setup and press install and enable.
 4. Click on the name of the plugin or in menu Setup > NEBackup (second option not works with GLPI version 0.90), and configure NEBackup with your preferences.
 5. Go to entities page, select your entity and click on NEBackup tab, then type the name of your TFTP server, the community of your switches (SNMP Read Write Community String, example: private) and if it's recursive or not. Click add button to save.
